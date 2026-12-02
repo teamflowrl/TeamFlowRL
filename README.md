@@ -3,7 +3,9 @@
 Code for **TeamFlowRL: Online Policy Optimization of Decentralized Flow Policies for
 Multi-Agent Coordination**.
 
-[Guowei Zou](https://guowei-zou.github.io/Guowei-Zou/), [Beiwen Zhang](https://beiwenzhang.github.io/BeiwenZhang/), [Haitao Wang](https://scholar.google.com/citations?user=UxDBK_MAAAAJ&hl=en), Hong Hong, [Zhiquan Chen](https://github.com/jasonZQ-C), [Hejun Wu](https://cse.sysu.edu.cn/teacher/WuHejun) (Sun Yat-sen University)
+[Guowei Zou](https://guowei-zou.github.io/Guowei-Zou/)\*, [Beiwen Zhang](https://beiwenzhang.github.io/BeiwenZhang/)\*, [Haitao Wang](https://scholar.google.com/citations?user=UxDBK_MAAAAJ&hl=en), Hong Hong, [Zhiquan Chen](https://github.com/jasonZQ-C), [Hejun Wu](https://cse.sysu.edu.cn/teacher/WuHejun)† (Sun Yat-sen University)
+
+\*Equal contribution &nbsp; †Corresponding author
 
 [Project page](https://teamflowrl.github.io/) · [Paper](https://arxiv.org/abs/2611.32645) · [Models](https://huggingface.co/teamflowrl/TeamFlowRL) · [Video](https://youtu.be/LGSe9EpH0lU)
 
